@@ -1,0 +1,37 @@
+
+<?xml version="1.0" encoding="UTF-8" ?>
+<Application
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MagungaHigh.App">
+
+    <Application.Resources>
+        <ResourceDictionary>
+
+            <Color x:Key="Primary">#D4AF37</Color>
+            <Color x:Key="BackgroundDark">#101114</Color>
+            <Color x:Key="SurfaceDark">#1C1E23</Color>
+            <Color x:Key="TextLight">#FFFFFF</Color>
+            <Color x:Key="TextMuted">#A5A5A5</Color>
+
+            <Style TargetType="ContentPage">
+                <Setter Property="BackgroundColor"
+                        Value="{StaticResource BackgroundDark}" />
+            </Style>
+
+            <Style TargetType="Label">
+                <Setter Property="TextColor"
+                        Value="{StaticResource TextLight}" />
+            </Style>
+
+            <Style TargetType="Button">
+                <Setter Property="BackgroundColor"
+                        Value="{StaticResource Primary}" />
+                <Setter Property="TextColor" Value="#101114" />
+                <Setter Property="CornerRadius" Value="12" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
